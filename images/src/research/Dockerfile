@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.9
-FROM quay.io/jupyter/datascience-notebook@sha256:dca3998d5dcb3fa63cdaf4f7b08f5c14e61baedcaad1bdbb2ac96fb0cc6b224a
+FROM quay.io/jupyter/datascience-notebook@sha256:19ec96212f99be984a6c97ef06a657bc198ce9d06f7fbf66876684b968952689
 
 SHELL [ "/bin/bash", "-eou", "pipefail", "-c" ]
 
